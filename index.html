@@ -1,28 +1,10 @@
 <!DOCTYPE html>
 <html>
-<head></head>
+<head>
+    <meta charset="UTF-8">
+    <title>TEST</title>
+</head>
 <body>
-<div>
-    <button id="copyButton">today</button>
-
-    <script>
-        document.getElementById('copyButton').addEventListener('click', () => {
-            // 今日の日付を取得
-            const now = new Date();
-            const yyyy = now.getFullYear();
-            const mm = String(now.getMonth() + 1).padStart(2, '0');
-            const dd = String(now.getDate()).padStart(2, '0');
-            
-            const today = `${yyyy}/${mm}/${dd}`;
-
-            // クリップボードへ書き込み
-            navigator.clipboard.writeText(today).then(() => {
-                alert('クリップボードにコピーしました: ' + today);
-            }).catch(err => {
-                console.error('コピーに失敗しました', err);
-            });
-        });
-    </script>
-</div>
+    <h1>Hello</h1>
 </body>
 </html>
